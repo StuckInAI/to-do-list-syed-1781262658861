@@ -48,7 +48,7 @@ export default function AddTodoForm({ onAdd }: AddTodoFormProps) {
         </button>
         <button
           type="submit"
-          className="px-4 py-3 bg-brand hover:bg-brand-dark text-white rounded-xl font-medium transition-colors flex items-center gap-2"
+          className="px-4 py-3 bg-brand hover:bg-brand-dark text-surface rounded-xl font-medium transition-colors flex items-center gap-2"
         >
           <Plus className="w-5 h-5" />
           <span className="hidden sm:inline">Add</span>

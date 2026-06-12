@@ -57,7 +57,7 @@ export default function SearchAndFilter({
               className={cn(
                 'px-3 py-1.5 rounded-lg text-xs font-medium transition-colors',
                 filter === f.value
-                  ? 'bg-brand text-white'
+                  ? 'bg-brand text-surface'
                   : 'text-text-secondary hover:text-text-primary hover:bg-surface-lighter'
               )}
             >
